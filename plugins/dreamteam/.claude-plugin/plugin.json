@@ -1,6 +1,7 @@
 {
   "name": "dreamteam",
-  "version": "0.2.0",
+  "displayName": "Dream Team Skills",
+  "version": "0.2.1",
   "description": "Dream Team skills for Claude Code. estimate: realistic ticket estimate by a senior engineer working with an AI assistant, with risks and a risk-adjusted total.",
   "author": {
     "name": "Taras Fediv"
