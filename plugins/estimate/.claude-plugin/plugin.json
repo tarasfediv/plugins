@@ -1,9 +1,10 @@
 {
   "name": "estimate",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Realistic ticket estimate by a senior engineer working with an AI assistant, with risks and a risk-adjusted total.",
   "author": {
     "name": "Taras Fediv"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
 }
