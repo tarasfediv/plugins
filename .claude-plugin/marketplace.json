@@ -6,9 +6,9 @@
   },
   "plugins": [
     {
-      "name": "dreamteam",
-      "source": "./plugins/dreamteam",
-      "description": "Dream Team skills for Claude Code. estimate: realistic ticket estimate by a senior engineer working with an AI assistant, with risks and a risk-adjusted total."
+      "name": "tarasfediv",
+      "source": "./plugins/tarasfediv",
+      "description": "Taras Fediv's skills for Claude Code. estimate: realistic ticket estimate by a senior engineer working with an AI assistant, with risks and a risk-adjusted total."
     }
   ]
 }
