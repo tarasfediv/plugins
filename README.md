@@ -1,4 +1,6 @@
-# Claude Code plugins
+<p align="center"><img src="assets/logo.png" width="96" alt=""></p>
+
+<h1 align="center">Claude Code plugins</h1>
 
 A small marketplace of Claude Code plugins.
 
