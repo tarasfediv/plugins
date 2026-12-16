@@ -1,0 +1,9 @@
+{
+  "name": "estimate",
+  "version": "0.1.0",
+  "description": "Realistic ticket estimate by a senior engineer working with an AI assistant, with risks and a risk-adjusted total.",
+  "author": {
+    "name": "Taras Fediv"
+  },
+  "license": "MIT"
+}

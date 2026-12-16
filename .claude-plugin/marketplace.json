@@ -1,0 +1,14 @@
+{
+  "name": "tarasfediv",
+  "description": "Claude Code plugins by Taras Fediv",
+  "owner": {
+    "name": "Taras Fediv"
+  },
+  "plugins": [
+    {
+      "name": "estimate",
+      "source": "./plugins/estimate",
+      "description": "Realistic ticket estimate by a senior engineer working with an AI assistant, with risks and a risk-adjusted total."
+    }
+  ]
+}
