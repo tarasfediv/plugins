@@ -8,11 +8,13 @@ A small marketplace of Claude Code plugins.
 
 ```
 /plugin marketplace add tarasfediv/plugins
-/plugin install estimate@tarasfediv
+/plugin install dreamteam@tarasfediv
 ```
 
 ## Plugins
 
-| Plugin | Command | What it does |
-|--------|---------|--------------|
-| [estimate](plugins/estimate) | `/estimate [ticket] [context]` | Realistic Redmine or Jira ticket estimate by a senior engineer who knows the project and works with an AI assistant: task breakdown, risks, and a risk-adjusted total. Read-only. |
+### dreamteam
+
+| Skill | Command | What it does |
+|-------|---------|--------------|
+| [estimate](plugins/dreamteam/skills/estimate/SKILL.md) | `/estimate [ticket] [context]` | Realistic Redmine or Jira ticket estimate by a senior engineer who knows the project and works with an AI assistant: task breakdown, risks, and a risk-adjusted total. Read-only. |

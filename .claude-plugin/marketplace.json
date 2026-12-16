@@ -6,9 +6,9 @@
   },
   "plugins": [
     {
-      "name": "estimate",
-      "source": "./plugins/estimate",
-      "description": "Realistic ticket estimate by a senior engineer working with an AI assistant, with risks and a risk-adjusted total."
+      "name": "dreamteam",
+      "source": "./plugins/dreamteam",
+      "description": "Dream Team skills for Claude Code. estimate: realistic ticket estimate by a senior engineer working with an AI assistant, with risks and a risk-adjusted total."
     }
   ]
 }
