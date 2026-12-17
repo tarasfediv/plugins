@@ -1,11 +1,12 @@
 {
   "name": "tarasfediv-dev",
   "displayName": "Taras Fediv Dev",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Taras Fediv's Claude Code tools for the developer workflow. estimate: realistic ticket estimate by a senior engineer working with an AI assistant, with risks and a risk-adjusted total.",
   "author": {
     "name": "Taras Fediv"
   },
   "license": "MIT",
-  "icon": "./.claude-plugin/icon.jpg"
+  "icon": "./.claude-plugin/icon.jpg",
+  "privacyPolicyUrl": "https://github.com/tarasfediv/plugins#privacy"
 }
