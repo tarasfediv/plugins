@@ -6,9 +6,9 @@
   },
   "plugins": [
     {
-      "name": "tarasfediv",
-      "source": "./plugins/tarasfediv",
-      "description": "Taras Fediv's skills for Claude Code. estimate: realistic ticket estimate by a senior engineer working with an AI assistant, with risks and a risk-adjusted total."
+      "name": "tarasfediv-dev",
+      "source": "./plugins/tarasfediv-dev",
+      "description": "Taras Fediv's Claude Code tools for the developer workflow. estimate: realistic ticket estimate by a senior engineer working with an AI assistant, with risks and a risk-adjusted total."
     }
   ]
 }
